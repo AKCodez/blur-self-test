@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blur Self-Test"
+  short_description: "Compare a pixelated video with a multi-frame estimate"
+  default_prompt: "Use $blur-self-test on my video, build a before-and-after slider, and show what survives the blur."
