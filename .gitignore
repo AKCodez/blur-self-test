@@ -21,3 +21,4 @@ dist/
 *.npy
 comparison.html
 *-comparison.html
+!assets/demo.jpg
